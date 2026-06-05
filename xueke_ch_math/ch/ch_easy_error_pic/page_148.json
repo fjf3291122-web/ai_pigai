@@ -1,0 +1,16 @@
+{
+  "worksheet_id": "page_148",
+  "topic": "chinese",
+  "title": "马说 课后巩固",
+  "keywords": ["绩优学案", "语文", "八年级下册", "马说", "韩愈", "课后巩固", "基础练", "提升练"],
+  "reference_images": ["page_148.jpg"],
+  "questions": [
+    {"id": "1", "lesson_label": "1", "question_type": "choice", "expr": "下列加点字读音有误的一项是", "expected_answer": "B", "common_wrong": []},
+    {"id": "2", "lesson_label": "2", "question_type": "choice", "expr": "下列句中加点词解释不正确的一项是", "expected_answer": "D", "common_wrong": []},
+    {"id": "3", "lesson_label": "3", "question_type": "choice", "expr": "下列句子中，朗读节奏划分不正确的一项是", "expected_answer": "A", "common_wrong": ["D"]},
+    {"id": "4", "lesson_label": "4", "question_type": "choice", "expr": "下列句子翻译有误的一项是", "expected_answer": "C", "common_wrong": ["A"]},
+    {"id": "5(1)", "lesson_label": "5(1)", "question_type": "concept_fill", "expr": "千里马的悲惨遭遇是", "expected_answer": "祗辱于奴隶人之手，骈死于槽枥之间，不以千里称也。", "common_wrong": []},
+    {"id": "5(2)", "lesson_label": "5(2)", "question_type": "concept_fill", "expr": "食马者不知马的具体表现是", "expected_answer": "策之不以其道，食之不能尽其材，鸣之而不能通其意。", "common_wrong": []},
+    {"id": "6(1)", "lesson_label": "6(1)", "question_type": "concept_fill", "expr": "而意常不足（足）", "expected_answer": "足够，充足", "common_wrong": ["满足"]}
+  ]
+}

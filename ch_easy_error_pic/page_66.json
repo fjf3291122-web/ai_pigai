@@ -1,0 +1,18 @@
+{
+  "worksheet_id": "page_66",
+  "topic": "chinese",
+  "title": "核舟记 课后巩固",
+  "keywords": ["绩优学案", "语文", "八年级下册", "核舟记", "宋起凤", "提升练"],
+  "reference_images": ["page_66.jpg"],
+  "questions": [
+    {"id": "4", "lesson_label": "4", "question_type": "choice", "expr": "下列句子与“中峨冠而多髯者为东坡”句式相同的一项是", "expected_answer": "B", "common_wrong": []},
+    {"id": "5(1)", "lesson_label": "5(1)", "question_type": "translation", "expr": "舟首尾长约八分有奇，高可二黍许。", "expected_answer": "船从头到尾长约八分多一点，大约有两个黄米粒那么高。", "common_wrong": ["两粒米"]},
+    {"id": "5(2)", "lesson_label": "5(2)", "question_type": "translation", "expr": "左臂挂念珠倚之——珠可历历数也。", "expected_answer": "左臂挂着念珠靠在左膝上——念珠可以清清楚楚地数出来。", "common_wrong": []},
+    {"id": "5(3)", "lesson_label": "5(3)", "question_type": "translation", "expr": "其人视端容寂，若听茶声然。", "expected_answer": "那人眼睛正视着（茶炉），神色平静，好像在听茶水烧开了没有的样子。", "common_wrong": []},
+    {"id": "6(1)", "lesson_label": "6(1)", "question_type": "concept_fill", "expr": "雉历历可数（历历）", "expected_answer": "清楚，分明", "common_wrong": []},
+    {"id": "6(2)", "lesson_label": "6(2)", "question_type": "concept_fill", "expr": "有客凭几假寐（凭）", "expected_answer": "倚靠", "common_wrong": []},
+    {"id": "6(3)", "lesson_label": "6(3)", "question_type": "concept_fill", "expr": "殆谓是欤（殆）", "expected_answer": "恐怕，大概", "common_wrong": ["赠送"]},
+    {"id": "7", "lesson_label": "7", "question_type": "choice", "expr": "下列句中加点词的意义和用法相同的一项是", "expected_answer": "D", "common_wrong": ["C"]},
+    {"id": "8", "lesson_label": "8", "question_type": "translation", "expr": "中有人，类司更卒，执桴鼓，若寒冻不胜者。", "expected_answer": "其中有人，像是打更的更夫，拿着鼓槌打鼓，好像不能忍受这寒冷的天气一样。", "common_wrong": []}
+  ]
+}

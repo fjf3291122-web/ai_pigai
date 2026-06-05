@@ -1,0 +1,856 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: 100%;
+  overflow-x: clip;
+  font-family: theme("fontFamily.sans");
+  /* 与 .page-bg-hero-stunning 渐变底部一致，避免滚到底时出现白条 */
+  background-color: #14b8a6;
+  color: theme("colors.ink.DEFAULT");
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 登录页挥手 */
+@keyframes mascot-wave-arm {
+  0%,
+  100% {
+    transform: rotate(-10deg);
+  }
+  50% {
+    transform: rotate(28deg);
+  }
+}
+
+.animate-mascot-wave-arm {
+  animation: mascot-wave-arm 0.85s ease-in-out infinite;
+  transform-origin: 78px 52px;
+}
+
+/* 路由切换：淡入淡出（进入页 300ms） */
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-page-fade {
+  animation: page-fade-in 300ms ease-out both;
+}
+
+/* 批改步骤切换：侧滑 + 轻微弹跳 */
+@keyframes step-flow-slide {
+  0% {
+    opacity: 0;
+    transform: translateX(24px) scale(0.97);
+  }
+  58% {
+    opacity: 1;
+    transform: translateX(-5px) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    /* 勿保留 translate(0)：否则祖先带 transform 会让 position:fixed 的置顶窗错位 */
+    transform: none;
+  }
+}
+
+.animate-step-flow {
+  animation: step-flow-slide 0.5s cubic-bezier(0.34, 1.35, 0.64, 1) both;
+}
+
+/* 面包屑末段随步骤更新 */
+@keyframes breadcrumb-swap {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-breadcrumb-swap {
+  animation: breadcrumb-swap 300ms cubic-bezier(0.33, 1, 0.68, 1) both;
+}
+
+/* 首页 / 全站：弹跳入场、活泼浮动、背景光晕 */
+@keyframes fade-up-in {
+  0% {
+    opacity: 0;
+    transform: translateY(32px) scale(0.92);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(-10px) scale(1.03);
+  }
+  75% {
+    transform: translateY(4px) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-fade-up-in {
+  animation: fade-up-in 0.55s cubic-bezier(0.34, 1.45, 0.64, 1) both;
+}
+
+.animate-bounce-in {
+  animation: fade-up-in 0.55s cubic-bezier(0.34, 1.45, 0.64, 1) both;
+}
+
+.stagger-1 {
+  animation-delay: 0.05s;
+}
+.stagger-2 {
+  animation-delay: 0.12s;
+}
+.stagger-3 {
+  animation-delay: 0.2s;
+}
+.stagger-4 {
+  animation-delay: 0.28s;
+}
+.stagger-5 {
+  animation-delay: 0.36s;
+}
+
+@keyframes float-gentle {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-16px) rotate(-3deg);
+  }
+  66% {
+    transform: translateY(-8px) rotate(3deg);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 3s ease-in-out infinite;
+}
+
+@keyframes hero-glow-drift {
+  0% {
+    opacity: 0.5;
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0.95;
+    transform: translate(4%, -2.5%) scale(1.1) rotate(2deg);
+  }
+}
+
+@keyframes flow-arrow-hint {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: translateX(0) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(7px) scale(1.15);
+  }
+}
+
+.animate-flow-arrow {
+  display: inline-block;
+  animation: flow-arrow-hint 1.6s ease-in-out infinite;
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.55);
+  }
+  65% {
+    transform: scale(1.12);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-pop-in {
+  animation: pop-in 0.48s cubic-bezier(0.34, 1.55, 0.64, 1) both;
+}
+
+@keyframes wiggle-soft {
+  0%,
+  100% {
+    transform: rotate(-4deg) scale(1);
+  }
+  50% {
+    transform: rotate(6deg) scale(1.05);
+  }
+}
+
+.animate-wiggle-soft {
+  animation: wiggle-soft 2.2s ease-in-out infinite;
+}
+
+@keyframes step-active-pop {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgb(81 197 39 / 0.45);
+  }
+  50% {
+    transform: scale(1.12);
+    box-shadow: 0 0 0 8px rgb(81 197 39 / 0);
+  }
+}
+
+.animate-step-active-pulse {
+  animation: step-active-pop 1.4s ease-in-out infinite;
+}
+
+@keyframes score-reveal {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.94);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-score-reveal {
+  animation: score-reveal 0.52s cubic-bezier(0.34, 1.4, 0.64, 1) both;
+}
+
+@keyframes deco-drift {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate(24px, -36px) scale(1.2);
+    opacity: 0.75;
+  }
+}
+
+.page-deco-floats {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.deco-bubble {
+  position: absolute;
+  border-radius: 9999px;
+  animation: deco-drift 7s ease-in-out infinite alternate;
+}
+
+.deco-bubble-1 {
+  top: 14%;
+  left: 6%;
+  height: 5.5rem;
+  width: 5.5rem;
+  background: rgb(254 240 138 / 0.4);
+}
+
+.deco-bubble-2 {
+  top: 58%;
+  right: 8%;
+  height: 4rem;
+  width: 4rem;
+  background: rgb(94 234 212 / 0.35);
+  animation-delay: 1.2s;
+  animation-duration: 9s;
+}
+
+.deco-bubble-3 {
+  bottom: 18%;
+  left: 18%;
+  height: 3rem;
+  width: 3rem;
+  background: rgb(163 230 53 / 0.3);
+  animation-delay: 2.4s;
+  animation-duration: 8s;
+}
+
+.deco-bubble-4 {
+  top: 32%;
+  right: 22%;
+  height: 2.25rem;
+  width: 2.25rem;
+  background: rgb(251 207 232 / 0.45);
+  animation-delay: 0.6s;
+  animation-duration: 6.5s;
+}
+
+/* —— 校园青春风：点阵底纹、漂浮贴纸、笔记本卡片、胶带角 —— */
+.page-campus-deco {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.campus-grid-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.55;
+  background-image: radial-gradient(rgb(82 196 26 / 0.09) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@keyframes campus-sticker-float {
+  0% {
+    transform: translateY(0) rotate(var(--sticker-rotate, -6deg));
+  }
+  100% {
+    transform: translateY(-14px) rotate(calc(var(--sticker-rotate, -6deg) + 8deg));
+  }
+}
+
+.campus-sticker {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.75rem;
+  width: 2.75rem;
+  border-radius: 1rem;
+  border: 1px solid rgb(255 255 255 / 0.85);
+  background: rgb(255 255 255 / 0.78);
+  box-shadow:
+    0 10px 28px rgb(82 196 26 / 0.12),
+    0 2px 6px rgb(15 90 75 / 0.06);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  animation: campus-sticker-float 5.5s ease-in-out infinite alternate;
+}
+
+.campus-sticker-1 {
+  top: 10%;
+  right: 10%;
+  --sticker-rotate: -10deg;
+  animation-delay: 0s;
+}
+
+.campus-sticker-2 {
+  top: 22%;
+  left: 5%;
+  --sticker-rotate: 8deg;
+  animation-delay: 0.8s;
+}
+
+.campus-sticker-3 {
+  bottom: 28%;
+  right: 6%;
+  --sticker-rotate: -5deg;
+  animation-delay: 1.6s;
+}
+
+.campus-sticker-4 {
+  bottom: 14%;
+  left: 10%;
+  --sticker-rotate: 12deg;
+  animation-delay: 2.2s;
+  height: 2.35rem;
+  width: 2.35rem;
+}
+
+.campus-sticker-5 {
+  top: 48%;
+  left: 4%;
+  --sticker-rotate: -14deg;
+  animation-delay: 1.1s;
+}
+
+/**
+ * 作业本卡片：暖白纸色 + 极淡装订线，不在正文区铺横线（避免与文字叠在一起显乱）
+ */
+.notebook-card {
+  background: linear-gradient(180deg, #fffef8 0%, #ffffff 14%, #ffffff 100%);
+  box-shadow:
+    inset 4px 0 0 0 rgb(252 165 165 / 0.22),
+    inset 0 1px 0 0 rgb(255 255 255 / 0.9);
+}
+
+.notebook-card--ruled {
+  position: relative;
+  isolation: isolate;
+}
+
+/* 可选：仅底部留白区显示淡横线（装饰用） */
+.notebook-card--ruled::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  height: 38%;
+  border-radius: inherit;
+  opacity: 0.5;
+  background-image: linear-gradient(transparent 31px, rgb(148 163 184 / 0.07) 32px);
+  background-size: 100% 32px;
+  background-position: 0 0.5rem;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgb(0 0 0 / 0.85) 35%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, rgb(0 0 0 / 0.85) 35%, transparent 100%);
+}
+
+.campus-tape-card::before,
+.campus-tape-card::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  top: -0.4rem;
+  z-index: 2;
+  height: 1.35rem;
+  width: 5rem;
+  border-radius: 2px;
+  opacity: 0.88;
+  box-shadow: 0 2px 6px rgb(15 90 75 / 0.08);
+}
+
+.campus-tape-card::before {
+  left: 1.25rem;
+  transform: rotate(-5deg);
+  background: linear-gradient(180deg, rgb(254 240 138 / 0.92), rgb(253 224 71 / 0.75));
+}
+
+.campus-tape-card::after {
+  right: 1.25rem;
+  transform: rotate(4deg);
+  background: linear-gradient(180deg, rgb(167 243 208 / 0.92), rgb(110 231 183 / 0.7));
+}
+
+.campus-tag {
+  @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[0.6875rem] font-bold ring-1;
+}
+
+.campus-tag--mint {
+  @apply bg-[#ecfdf5] text-[#047857] ring-emerald-200/80;
+}
+
+.campus-tag--sun {
+  @apply bg-[#fffbeb] text-[#b45309] ring-amber-200/80;
+}
+
+.campus-tag--sky {
+  @apply bg-sky-50 text-sky-700 ring-sky-200/80;
+}
+
+.campus-tag--pink {
+  @apply bg-rose-50 text-rose-700 ring-rose-200/80;
+}
+
+.campus-flow-chip {
+  @apply inline-flex items-center gap-1 rounded-full border border-white/70 bg-white/65 px-2.5 py-1 text-[0.6875rem] font-bold text-ink-navActive shadow-sm backdrop-blur-sm;
+}
+
+.campus-subject-math {
+  border-left-color: rgb(56 189 248) !important;
+  background-image: linear-gradient(135deg, rgb(240 249 255 / 0.95), rgb(255 255 255 / 0.98));
+}
+
+.campus-subject-english {
+  border-left-color: rgb(251 113 133) !important;
+  background-image: linear-gradient(135deg, rgb(255 241 242 / 0.95), rgb(255 255 255 / 0.98));
+}
+
+.campus-banner-strip {
+  @apply flex flex-wrap items-center justify-center gap-2 rounded-2xl border border-dashed border-primary/25 bg-gradient-to-r from-[#FEF9C3]/70 via-white/60 to-[#ecfdf5]/80 px-4 py-2.5 text-center text-caption font-semibold text-ink-muted;
+}
+
+@keyframes card-shine-sweep {
+  0%,
+  58% {
+    transform: translateX(-120%) skewX(-12deg);
+    opacity: 0;
+  }
+  64% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateX(120%) skewX(-12deg);
+    opacity: 0;
+  }
+}
+
+.home-hero-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.home-hero-card::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: -40% -60%;
+  z-index: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 42%,
+    rgb(255 255 255 / 0.55) 50%,
+    transparent 58%
+  );
+  animation: card-shine-sweep 5.5s ease-in-out infinite;
+}
+
+.home-hero-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/**
+ * 品牌背景：顶部鹅黄 → 中部薄荷过渡 → 底部偏青绿（偏图一竖向渐变，比旧版更饱和、更「惊艳」）
+ * `.page-bg-mint-warm` 与 `.page-bg-hero-stunning` 同一套，避免登录/首页色差。
+ */
+.page-bg-mint-warm,
+.page-bg-hero-stunning {
+  position: relative;
+  background-color: #fffbeb;
+  background-image:
+    radial-gradient(ellipse 110% 70% at 50% -15%, rgba(255, 251, 235, 0.98), transparent 42%),
+    radial-gradient(ellipse 70% 55% at 8% 35%, rgba(254, 243, 199, 0.75), transparent 52%),
+    radial-gradient(ellipse 65% 50% at 96% 28%, rgba(253, 224, 71, 0.35), transparent 48%),
+    radial-gradient(ellipse 90% 65% at 50% 115%, rgba(45, 212, 191, 0.55), transparent 58%),
+    linear-gradient(
+      180deg,
+      #fffbeb 0%,
+      #fef3c7 14%,
+      #ecfccb 38%,
+      #a7f3d0 62%,
+      #5eead4 82%,
+      #14b8a6 100%
+    );
+}
+
+.page-bg-mint-warm::before,
+.page-bg-hero-stunning::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 75% 55% at 12% 22%, rgb(254 240 138 / 0.42), transparent 52%),
+    radial-gradient(ellipse 65% 50% at 88% 72%, rgb(94 234 212 / 0.32), transparent 55%);
+  animation: hero-glow-drift 11s ease-in-out infinite alternate;
+}
+
+.page-bg-mint-warm::after,
+.page-bg-hero-stunning::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.038;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@layer components {
+  /** 批改页主卡片：半透明白 + 毛玻璃（浓淡由 --glass-* 变量控制，见设置页滑条） */
+  .glass-panel {
+    @apply shadow-card ring-1;
+    border: 1px solid rgb(255 255 255 / var(--glass-border-alpha, 0.55));
+    background-color: rgb(255 255 255 / var(--glass-panel-alpha, 0.6));
+    --tw-ring-color: rgb(255 255 255 / var(--glass-ring-alpha, 0.4));
+    -webkit-backdrop-filter: blur(var(--glass-blur, 16px));
+    backdrop-filter: blur(var(--glass-blur, 16px));
+  }
+
+  .glass-panel-inner {
+    @apply shadow-sm ring-1;
+    border: 1px solid rgb(255 255 255 / calc(var(--glass-border-alpha, 0.55) * 0.85));
+    background-color: rgb(255 255 255 / var(--glass-inner-alpha, 0.4));
+    --tw-ring-color: rgb(255 255 255 / calc(var(--glass-ring-alpha, 0.4) * 0.75));
+    -webkit-backdrop-filter: blur(var(--glass-blur, 12px));
+    backdrop-filter: blur(var(--glass-blur, 12px));
+  }
+
+  /** 结果区内层块：更透，叠在 glass-panel 上 */
+  .glass-tint {
+    @apply border border-primary/20 shadow-sm ring-1 ring-white/25;
+    background-color: rgb(244 252 240 / var(--glass-tint-alpha, 0.35));
+    -webkit-backdrop-filter: blur(var(--glass-blur, 12px));
+    backdrop-filter: blur(var(--glass-blur, 12px));
+  }
+
+  .glass-tint-warm {
+    @apply border border-amber-200/45 shadow-sm ring-1 ring-white/20;
+    background-color: rgb(255 251 235 / var(--glass-tint-warm-alpha, 0.35));
+    -webkit-backdrop-filter: blur(var(--glass-blur, 12px));
+    backdrop-filter: blur(var(--glass-blur, 12px));
+  }
+
+  /** 深绿色主按钮（开始批改、表单提交等）— hover 200ms */
+  .btn-brand-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-brand px-8 py-3 text-small font-semibold text-white shadow-card outline-none transition-all duration-button ease-smooth;
+    @apply hover:-translate-y-0.5 hover:bg-brand-hover hover:shadow-[0_10px_28px_rgba(82,196,26,0.38)];
+    @apply active:translate-y-0.5 active:shadow-[0_4px_14px_rgba(82,196,26,0.22)];
+    @apply disabled:pointer-events-none disabled:translate-y-0 disabled:bg-gray-300 disabled:text-ink-muted disabled:opacity-100 disabled:shadow-none;
+  }
+
+  /** 薄荷绿导航登录按钮 */
+  .btn-accent-mint-solid {
+    @apply inline-flex shrink-0 items-center justify-center rounded-full bg-accent-mint px-5 py-2 text-small font-semibold text-white shadow-card outline-none transition-all duration-button ease-smooth;
+    @apply hover:-translate-y-0.5 hover:bg-accent-mint-hover hover:shadow-[0_10px_26px_rgba(143,217,193,0.45)];
+    @apply active:translate-y-0.5 active:shadow-[0_4px_12px_rgba(143,217,193,0.28)];
+    @apply disabled:pointer-events-none disabled:translate-y-0 disabled:bg-gray-300 disabled:text-ink-muted disabled:shadow-none;
+  }
+
+  /** 圆形图标按钮（帮助 FAB） */
+  .btn-icon-fab {
+    @apply inline-flex items-center justify-center rounded-full bg-brand text-white shadow-fab outline-none transition-all duration-button ease-smooth;
+    @apply hover:-translate-y-1 hover:bg-brand-hover hover:shadow-[0_12px_32px_rgba(82,196,26,0.42)];
+    @apply active:translate-y-0 active:shadow-[0_6px_18px_rgba(82,196,26,0.35)];
+    @apply disabled:pointer-events-none disabled:translate-y-0 disabled:bg-gray-300 disabled:shadow-none;
+  }
+
+  /**
+   * 批改步骤条：横向约 15% / 55%（第二步，left 见 StepIndicator 内联）/ 90%；连线 ::before 自 15% 至第三步圆心 90%。
+   */
+  .step-indicator-shell {
+    @apply glass-panel w-full max-w-full gap-3 overflow-hidden rounded-card px-3 py-3 transition-[box-shadow] duration-button ease-smooth;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    /* 步骤轨 + 右侧按钮视为一行，在白框内垂直居中 */
+    align-items: center;
+    column-gap: 0.75rem;
+    row-gap: 0;
+  }
+
+  .step-indicator-track {
+    position: relative;
+    display: block;
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    /* 绝对定位子项不参与撑高：min-height 仅略大于圆+双行文案，避免底部大块留白 */
+    min-height: 5.1rem;
+    margin: 0;
+    padding: 0.35rem 0 0.35rem;
+    overflow: hidden;
+  }
+
+  .step-indicator-track::before {
+    content: "";
+    position: absolute;
+    left: 15%;
+    width: calc(90% - 15%);
+    /* 与圆心对齐：track 上内边距 + h-9 圆半径 */
+    top: calc(0.35rem + 1.125rem);
+    height: 2px;
+    z-index: 0;
+    border-radius: 1px;
+    background-color: rgb(229 231 235);
+  }
+
+  .step-indicator-li {
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    width: max-content;
+    max-width: min(7.5rem, 28vw);
+    flex-direction: column;
+    align-items: center;
+    transform: translateX(-50%);
+  }
+
+  .step-indicator-track > .step-indicator-li:nth-of-type(1) {
+    left: max(15%, 3.25rem);
+  }
+
+  .step-indicator-track > .step-indicator-li:nth-of-type(3) {
+    left: min(90%, calc(100% - 3.25rem));
+  }
+
+  .step-indicator-actions {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    border-top: none;
+    padding-top: 0;
+    padding-right: 0;
+    padding-left: 0.25rem;
+  }
+
+  @media (max-width: 479px) {
+    .step-indicator-shell {
+      grid-template-columns: 1fr;
+      align-items: stretch;
+      column-gap: 0;
+      row-gap: 0.75rem;
+    }
+
+    .step-indicator-track {
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    .step-indicator-actions {
+      grid-column: 1;
+      grid-row: 2;
+      justify-self: stretch;
+      border-top: 1px solid rgba(0, 0, 0, 0.06);
+      padding-top: 0.5rem;
+      padding-right: 0;
+    }
+  }
+
+  @media (min-width: 480px) {
+    .step-indicator-shell {
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
+  }
+}
+
+/* 毛玻璃浓淡默认值（设置滑条会覆盖为内联变量） */
+:root {
+  --glass-panel-alpha: 0.6;
+  --glass-inner-alpha: 0.4;
+  --glass-scrim-alpha: 0.16;
+  --glass-scrim-blur: 10px;
+  --glass-tint-alpha: 0.35;
+  --glass-tint-warm-alpha: 0.35;
+  --glass-border-alpha: 0.55;
+  --glass-ring-alpha: 0.4;
+  --glass-blur: 16px;
+}
+
+/** 弹层遮罩（选择图片等），随浓淡滑条变化 */
+.glass-scrim {
+  background-color: rgb(255 255 255 / var(--glass-scrim-alpha, 0.16));
+  -webkit-backdrop-filter: blur(var(--glass-scrim-blur, 8px));
+  backdrop-filter: blur(var(--glass-scrim-blur, 8px));
+}
+
+/** 弹层内次级按钮/输入底 */
+.glass-surface {
+  border: 1px solid rgb(255 255 255 / calc(var(--glass-border-alpha, 0.55) * 0.9));
+  background-color: rgb(255 255 255 / var(--glass-inner-alpha, 0.4));
+  -webkit-backdrop-filter: blur(calc(var(--glass-blur, 12px) * 0.85));
+  backdrop-filter: blur(calc(var(--glass-blur, 12px) * 0.85));
+}
+
+.glass-opacity-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  border-radius: 9999px;
+  border: 2px solid rgb(255 255 255 / 0.9);
+  background: linear-gradient(135deg, #9ee070, #51c527);
+  box-shadow: 0 1px 4px rgb(81 197 39 / 0.35);
+  cursor: pointer;
+}
+
+.glass-opacity-range::-moz-range-thumb {
+  width: 1.125rem;
+  height: 1.125rem;
+  border-radius: 9999px;
+  border: 2px solid rgb(255 255 255 / 0.9);
+  background: linear-gradient(135deg, #9ee070, #51c527);
+  box-shadow: 0 1px 4px rgb(81 197 39 / 0.35);
+  cursor: pointer;
+}
+
+/* 用户偏好：由设置页在 document.documentElement 上切换 class */
+html.pref-large-text {
+  font-size: 110%;
+}
+
+html.pref-reduce-motion .animate-page-fade,
+html.pref-reduce-motion .animate-step-flow,
+html.pref-reduce-motion .animate-mascot-wave-arm,
+html.pref-reduce-motion .animate-fade-up-in,
+html.pref-reduce-motion .animate-bounce-in,
+html.pref-reduce-motion .animate-pop-in,
+html.pref-reduce-motion .animate-wiggle-soft,
+html.pref-reduce-motion .animate-step-active-pulse,
+html.pref-reduce-motion .animate-score-reveal,
+html.pref-reduce-motion .animate-float-gentle,
+html.pref-reduce-motion .animate-flow-arrow,
+html.pref-reduce-motion .deco-bubble,
+html.pref-reduce-motion .campus-sticker,
+html.pref-reduce-motion .campus-grid-pattern,
+html.pref-reduce-motion .page-bg-mint-warm::before,
+html.pref-reduce-motion .page-bg-hero-stunning::before,
+html.pref-reduce-motion .home-hero-card::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  animation-delay: 0ms !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+html.pref-reduce-motion .stagger-1,
+html.pref-reduce-motion .stagger-2,
+html.pref-reduce-motion .stagger-3,
+html.pref-reduce-motion .stagger-4,
+html.pref-reduce-motion .stagger-5,
+html.pref-reduce-motion [class*="animation-delay"] {
+  animation-delay: 0ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up-in,
+  .animate-bounce-in,
+  .animate-pop-in,
+  .animate-wiggle-soft,
+  .animate-step-active-pulse,
+  .animate-score-reveal,
+  .animate-float-gentle,
+  .animate-flow-arrow,
+  .deco-bubble,
+  .campus-sticker,
+  .campus-grid-pattern,
+  .page-bg-mint-warm::before,
+  .page-bg-hero-stunning::before,
+  .home-hero-card::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

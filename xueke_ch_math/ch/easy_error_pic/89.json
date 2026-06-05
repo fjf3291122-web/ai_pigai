@@ -1,0 +1,33 @@
+{
+  "worksheet_id": "89",
+  "topic": "geometry",
+  "title": "第89课时 解直角三角形的应用(3)",
+  "keywords": ["解直角三角形", "北偏东", "灯塔", "海里", "方位角", "tan", "仰角", "89课时"],
+  "reference_images": ["89.jpg"],
+  "questions": [
+    {
+      "id": "1",
+      "question_type": "calculation",
+      "expr": "船从A向东航行，灯塔M在A北偏东60°，AM=100海里，求到M最近还需航行",
+      "expected_answer": "50√3"
+    },
+    {
+      "id": "2",
+      "question_type": "calculation",
+      "expr": "船每小时20海里向东，1小时后在B岛P北偏西30°，再航行2小时到C，求PC",
+      "expected_answer": "40√3"
+    },
+    {
+      "id": "3",
+      "question_type": "calculation",
+      "expr": "A到B北偏东65°航程30√2km，B到C北偏西40°，C在A北偏东20°，求AC",
+      "expected_answer": "30+10√3"
+    },
+    {
+      "id": "4",
+      "question_type": "fill_blank",
+      "expr": "灯塔O危险半径100km，船自西向东，A处O在北偏东60°，航行100km到B处O在北偏东37°，是否改道",
+      "expected_answer": "不需要改道"
+    }
+  ]
+}

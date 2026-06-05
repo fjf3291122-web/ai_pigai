@@ -1,0 +1,87 @@
+{
+  "worksheet_id": "83",
+  "topic": "geometry",
+  "title": "第83课时 特殊角的三角函数(1)",
+  "keywords": ["特殊角", "三角函数", "sin", "cos", "tan", "30°", "45°", "60°", "锐角三角函数", "83课时"],
+  "reference_images": ["83.jpg"],
+  "questions": [
+    {
+      "id": "1",
+      "question_type": "choice",
+      "expr": "sin 60° 的值",
+      "expected_answer": "C"
+    },
+    {
+      "id": "2(1)",
+      "question_type": "fill_blank",
+      "expr": "Rt△ABC，∠C=90°，sin A=1/2，∠A=",
+      "expected_answer": "30°"
+    },
+    {
+      "id": "2(2)",
+      "question_type": "fill_blank",
+      "expr": "cos A=√3/2，∠A=",
+      "expected_answer": "30°"
+    },
+    {
+      "id": "2(3)",
+      "question_type": "fill_blank",
+      "expr": "tan A=√3，∠A=",
+      "expected_answer": "60°"
+    },
+    {
+      "id": "2(4)",
+      "question_type": "fill_blank",
+      "expr": "√2 sin A=1，∠A=",
+      "expected_answer": "45°"
+    },
+    {
+      "id": "3(1)",
+      "question_type": "calculation",
+      "expr": "√2 sin 30°·cos 45°+cos 60°",
+      "expected_answer": "1"
+    },
+    {
+      "id": "3(2)",
+      "question_type": "calculation",
+      "expr": "|√3-√2|+(√2015-1)^0+2sin45°-2cos30°",
+      "expected_answer": "1"
+    },
+    {
+      "id": "4",
+      "question_type": "fill_blank",
+      "expr": "|sin A-1/2|+|tan B-√3|=0，△ABC形状",
+      "expected_answer": "直角三角形"
+    },
+    {
+      "id": "5",
+      "question_type": "choice",
+      "expr": "不能使△ABC为直角三角形的条件",
+      "expected_answer": "C"
+    },
+    {
+      "id": "6",
+      "question_type": "fill_blank",
+      "expr": "圆O半径3，直径AB与弦CD交于E，AC=2，求cos D",
+      "expected_answer": "1/3"
+    },
+    {
+      "id": "7",
+      "question_type": "calculation",
+      "expr": "Rt△ABC，∠ACB=90°，cos A=√3/2，AB=8，求∠A与面积",
+      "expected_answer": "30°,8√3"
+    },
+    {
+      "id": "8(1)",
+      "question_type": "fill_blank",
+      "expr": "y=√3 x+2√3 与 x、y 轴交点",
+      "expected_answer": "A(-2,0),B(0,2√3)"
+    },
+    {
+      "id": "8(2)",
+      "question_type": "fill_blank",
+      "expr": "求 ∠BAO",
+      "expected_answer": "60°"
+    }
+  ]
+}

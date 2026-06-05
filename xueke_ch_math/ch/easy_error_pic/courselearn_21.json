@@ -1,0 +1,65 @@
+{
+  "worksheet_id": "courselearn_21",
+  "topic": "generic",
+  "title": "2.2.1 有理数的乘法 第1课时",
+  "keywords": ["有理数", "乘法", "倒数", "相反数", "绝对值", "数轴", "courselearn"],
+  "reference_images": ["courselearn_21.jpg"],
+  "questions": [
+    {"id": "1", "question_type": "choice", "expr": "夯实五分钟 第1题", "expected_answer": "B"},
+    {"id": "2", "question_type": "choice", "expr": "夯实五分钟 第2题", "expected_answer": "D"},
+    {"id": "3", "question_type": "choice", "expr": "夯实五分钟 第3题", "expected_answer": "C"},
+    {
+      "id": "4",
+      "question_type": "fill_blank",
+      "expr": "互为相反数的两个数的和；互为倒数的两个数的积",
+      "expected_answer": "0,1"
+    },
+    {
+      "id": "5",
+      "question_type": "fill_blank",
+      "expr": "-2/5 的绝对值、相反数、倒数",
+      "expected_answer": "2/5,2/5,-5/2"
+    },
+    {"id": "6", "question_type": "choice", "expr": "素养稳提升 第6题", "expected_answer": "C"},
+    {"id": "7", "question_type": "choice", "expr": "数轴比较大小 第7题", "expected_answer": "D"},
+    {"id": "8", "question_type": "choice", "expr": "素养稳提升 第8题", "expected_answer": "D"},
+    {"id": "9", "question_type": "choice", "expr": "数轴 第9题", "expected_answer": "A"},
+    {"id": "10", "question_type": "choice", "expr": "素养稳提升 第10题", "expected_answer": "B"},
+    {
+      "id": "11",
+      "question_type": "fill_blank",
+      "expr": "若|x|=7，x的倒数",
+      "expected_answer": "±1/7"
+    },
+    {
+      "id": "12(1)",
+      "question_type": "fill_blank",
+      "expr": "a<0 时比较 2a 与 a",
+      "expected_answer": "<"
+    },
+    {
+      "id": "12(2)",
+      "question_type": "fill_blank",
+      "expr": "a<c<0<b 时 abc 的符号",
+      "expected_answer": ">"
+    },
+    {
+      "id": "13",
+      "question_type": "fill_blank",
+      "expr": "-11 的负倒数",
+      "expected_answer": "1/11"
+    },
+    {
+      "id": "14",
+      "question_type": "fill_blank",
+      "expr": "x,y 互为倒数，求 (-xy)^2023",
+      "expected_answer": "-1"
+    },
+    {
+      "id": "15",
+      "question_type": "fill_blank",
+      "expr": "-(-2)的相反数；-5/3倒数的绝对值",
+      "expected_answer": "-2,3/5"
+    }
+  ]
+}

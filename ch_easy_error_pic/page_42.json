@@ -1,0 +1,49 @@
+{
+  "worksheet_id": "page_42",
+  "topic": "chinese",
+  "title": "候鸟迁徙 阅读巩固（续）",
+  "keywords": ["绩优学案", "语文", "八年级下册", "候鸟迁徙", "说明文", "中考练"],
+  "reference_images": ["page_42.jpg"],
+  "questions": [
+    {
+      "id": "5",
+      "lesson_label": "5",
+      "question_type": "fill_blank",
+      "expr": "选文②～⑥段从候鸟迁徙的原因、候鸟迁徙的观测、____、____、____五个方面依次介绍了候鸟迁徙的知识。",
+      "expected_answer": "候鸟迁徙的路线；候鸟迁徙的智慧；候鸟迁徙的困难",
+      "common_wrong": ["候鸟迁徙的过程"]
+    },
+    {
+      "id": "6",
+      "lesson_label": "6",
+      "question_type": "short_answer",
+      "expr": "选文第⑥段主要使用了哪种说明方法？有何作用？",
+      "expected_answer": "举例子。举了家燕从英国迁徙到南非的例子，具体、真切、形象地说明了候鸟在迁徙途中要遭遇许多困难。",
+      "common_wrong": []
+    },
+    {
+      "id": "7",
+      "lesson_label": "7",
+      "question_type": "choice",
+      "expr": "下列对选文理解不正确的一项是",
+      "expected_answer": "C",
+      "common_wrong": ["D"]
+    },
+    {
+      "id": "8",
+      "lesson_label": "8",
+      "question_type": "short_answer",
+      "expr": "请联系选文内容，探究下面的材料，写出探究结果。",
+      "expected_answer": "人们采取多种措施保护候鸟，其生态环境得到改善，候鸟迁徙中受到的伤害在减少，数量在增加。",
+      "common_wrong": []
+    },
+    {
+      "id": "9",
+      "lesson_label": "9",
+      "question_type": "choice",
+      "expr": "（2024·青岛中考节选）语段中画线的句子有语病，以下修改恰当的一项是",
+      "expected_answer": "B",
+      "common_wrong": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "worksheet_id": "page_140",
+  "topic": "chinese",
+  "title": "北冥有鱼·庄子与惠子 提升练/中考练（续）",
+  "keywords": ["绩优学案", "语文", "八年级下册", "北冥有鱼", "庄子与惠子", "运斤成风", "提升练", "中考练"],
+  "reference_images": ["page_140.jpg"],
+  "questions": [
+    {"id": "2", "lesson_label": "2", "question_type": "fill_blank", "expr": "《北冥有鱼》综合运用夸张和比喻的句子是", "expected_answer": "其翼若垂天之云", "common_wrong": ["水击三千里"]},
+    {"id": "3", "lesson_label": "3", "question_type": "fill_blank", "expr": "惠子从认知规律的角度对庄子的话提出了质疑的句子是", "expected_answer": "子非鱼，安知鱼之乐", "common_wrong": []},
+    {"id": "6(1)", "lesson_label": "6(1)", "question_type": "concept_fill", "expr": "若蝇翼（若）", "expected_answer": "好像", "common_wrong": ["像"]},
+    {"id": "6(2)", "lesson_label": "6(2)", "question_type": "concept_fill", "expr": "运斤成风（运）", "expected_answer": "挥动", "common_wrong": []},
+    {"id": "6(3)", "lesson_label": "6(3)", "question_type": "concept_fill", "expr": "尽垩而鼻不伤（尽）", "expected_answer": "（砍）干净", "common_wrong": ["削掉"]},
+    {"id": "6(4)", "lesson_label": "6(4)", "question_type": "concept_fill", "expr": "尝试为寡人为之（为）", "expected_answer": "表演", "common_wrong": ["作"]},
+    {"id": "7", "lesson_label": "7", "question_type": "choice", "expr": "“吾无以为质矣”中“质”指的是", "expected_answer": "D", "common_wrong": []},
+    {"id": "8(1)", "lesson_label": "8(1)", "question_type": "fill_blank", "expr": "从这则故事中引申出的一个成语是", "expected_answer": "运斤成风", "common_wrong": []},
+    {"id": "8(2)", "lesson_label": "8(2)", "question_type": "short_answer", "expr": "成语的意思是", "expected_answer": "比喻手法纯熟，技术高超", "common_wrong": []},
+    {"id": "9", "lesson_label": "9", "question_type": "translation", "expr": "臣则尝能斫之，虽然，臣之质死久矣。", "expected_answer": "我确实曾经会挥斧头砍削鼻子尖上的灰，虽然这样，（但）我那个搭档死去很久了。", "common_wrong": []},
+    {"id": "10", "lesson_label": "10", "question_type": "short_answer", "expr": "庄子在惠子墓前讲这个故事的目的是什么？表达了庄子怎样的心情？", "expected_answer": "表达了知音难求的心情，慨叹自惠子死后，他就没有可以谈话的知己了，表达了对老友的怀念。", "common_wrong": []},
+    {"id": "11", "lesson_label": "11", "question_type": "choice", "expr": "下列关于《北冥有鱼》和《庄子与惠子游于濠梁之上》的说法，有误的一项是", "expected_answer": "C", "common_wrong": []}
+  ]
+}

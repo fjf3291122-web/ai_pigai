@@ -1,0 +1,63 @@
+{
+  "worksheet_id": "harkwork_127",
+  "topic": "fraction",
+  "title": "基础夯实 分式的基本性质",
+  "keywords": ["分式的基本性质", "分式变形", "约分", "通分", "设参数", "整体代入", "127"],
+  "reference_images": ["harkwork_127.jpg"],
+  "questions": [
+    {
+      "id": "1",
+      "question_type": "choice",
+      "expr": "分式 x/(x+y) 中 x,y 都扩大为原来的2倍，分式的值",
+      "expected_answer": "D"
+    },
+    {
+      "id": "2",
+      "question_type": "fill_blank",
+      "expr": "(x+5)/(2x+1) = (x+5)(3m+2)/((2x+1)(7-2m)) 成立时 m=",
+      "expected_answer": "1"
+    },
+    {
+      "id": "3(1)",
+      "question_type": "fill_blank",
+      "expr": "约分 (-16x^2y^3)/(20xy^4)",
+      "expected_answer": "-4x/(5y)"
+    },
+    {
+      "id": "3(2)",
+      "question_type": "fill_blank",
+      "expr": "约分 (x^2+6x+9)/(x^2-9)",
+      "expected_answer": "(x+3)/(x-3)"
+    },
+    {
+      "id": "4",
+      "question_type": "calculation",
+      "expr": "已知 a=2b≠0，求 (a^2-b^2)/(a^2-ab)",
+      "expected_answer": "3/2"
+    },
+    {
+      "id": "5(1)",
+      "question_type": "calculation",
+      "expr": "通分 x/(6ab^2) 与 y/(9a^2bc)",
+      "expected_answer": "18a^2b^2c"
+    },
+    {
+      "id": "5(2)",
+      "question_type": "calculation",
+      "expr": "通分 (a-1)/(a^2+2a+1) 与 6/(a^2-1)",
+      "expected_answer": "(a+1)^2(a-1)"
+    },
+    {
+      "id": "6",
+      "question_type": "calculation",
+      "expr": "若 a/4=b/5=c/6≠0，求 (a+b)/c",
+      "expected_answer": "3/2"
+    },
+    {
+      "id": "7",
+      "question_type": "calculation",
+      "expr": "已知 1/x+1/y=3，求 (5x+3xy+5y)/(x-2xy+y)",
+      "expected_answer": "18"
+    }
+  ]
+}
