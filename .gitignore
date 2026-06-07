@@ -15,6 +15,7 @@ venv/
 uploads/
 *.jsonl
 grading_disputes.db
+workspace.db
 
 # IDE
 .idea/
@@ -30,3 +31,6 @@ Thumbs.db
 
 # Frontend (see frontend/.gitignore for node_modules)
 frontend/dist/
+public/
+
+.vercel

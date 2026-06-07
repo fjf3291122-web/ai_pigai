@@ -1,0 +1,16 @@
+.env
+.env.*
+uploads/**
+ch_easy_error_pic/**
+kunanku/**
+xueke_en/**
+xueke_ch_math/**
+agent-transcripts/**
+terminals/**
+*.db
+*.db-journal
+__pycache__/**
+.pytest_cache/**
+.git/**
+frontend/node_modules/**
+frontend/.vercel/**

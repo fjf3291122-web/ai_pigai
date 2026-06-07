@@ -13,12 +13,12 @@ try:
 except ImportError:
     pass
 
-UPLOAD_FOLDER = BASE_DIR / "uploads"
-FRONTEND_DIST = BASE_DIR / "frontend" / "dist"
+UPLOAD_FOLDER = Path(os.getenv("UPLOAD_FOLDER", str(BASE_DIR / "uploads")))
+FRONTEND_DIST = Path(os.getenv("FRONTEND_DIST", str(BASE_DIR / "frontend" / "dist")))
 GRADING_FEEDBACK_LOG = BASE_DIR / "grading_feedback.jsonl"
 PRODUCT_FEEDBACK_LOG = BASE_DIR / "product_feedback.jsonl"
-GRADING_DISPUTES_DB = BASE_DIR / "grading_disputes.db"
-WORKSPACE_DB = BASE_DIR / "workspace.db"
+GRADING_DISPUTES_DB = Path(os.getenv("GRADING_DISPUTES_DB", str(BASE_DIR / "grading_disputes.db")))
+WORKSPACE_DB = Path(os.getenv("WORKSPACE_DB", str(BASE_DIR / "workspace.db")))
 
 ALLOWED_UPLOAD_EXT = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".gif", ".pdf"}
 MAX_UPLOAD_BYTES = int(os.getenv("MAX_UPLOAD_BYTES", str(15 * 1024 * 1024)))
@@ -38,9 +38,11 @@ FLASK_PORT = int(os.getenv("FLASK_PORT", "50003"))
 BATCH_GRADE_CONCURRENCY = max(1, min(4, int(os.getenv("BATCH_GRADE_CONCURRENCY", "2"))))
 
 # 批改 / 学情 LLM（Moonshot Kimi，OpenAI 兼容）
-MOONSHOT_API_BASE = os.getenv("MOONSHOT_API_BASE", "https://api.moonshot.cn/v1").rstrip("/")
-MOONSHOT_API_KEY = os.getenv("MOONSHOT_API_KEY", "").strip()
-MOONSHOT_VISION_MODEL = os.getenv("MOONSHOT_VISION_MODEL", "kimi-k2.6")
+MOONSHOT_API_KEY = (os.getenv("MOONSHOT_API_KEY") or os.getenv("MOONSHOT_KEY") or "").strip()
+MOONSHOT_API_BASE = (
+    os.getenv("MOONSHOT_API_BASE") or os.getenv("MOONSHOT_BASE_URL") or "https://api.moonshot.cn/v1"
+).rstrip("/")
+MOONSHOT_VISION_MODEL = os.getenv("MOONSHOT_VISION_MODEL") or os.getenv("MOONSHOT_VL_MODEL") or "kimi-k2.6"
 MOONSHOT_TEXT_MODEL = os.getenv("MOONSHOT_TEXT_MODEL", "kimi-k2.6")
 
 # π 助手 LLM（Agnes OpenAI 兼容 API，与批改分离）

@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "cd frontend && npm ci && npm run build && rm -rf ../public && mkdir -p ../public && cp -r dist/* ../public/",
+  "rewrites": [
+    { "source": "/((?!api/|uploads/|assets/).*)", "destination": "/index.html" }
+  ]
+}

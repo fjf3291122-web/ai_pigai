@@ -2,6 +2,19 @@
 from __future__ import annotations
 
 import logging
+import os
+from pathlib import Path
+
+if os.getenv("VERCEL") or os.getenv("VERCEL_ENV"):
+    _tmp = Path("/tmp/grading-app")
+    _tmp.mkdir(parents=True, exist_ok=True)
+    os.environ.setdefault("WORKSPACE_DB", str(_tmp / "workspace.db"))
+    os.environ.setdefault("GRADING_DISPUTES_DB", str(_tmp / "grading_disputes.db"))
+    os.environ.setdefault("UPLOAD_FOLDER", str(_tmp / "uploads"))
+    _root = Path(__file__).resolve().parent
+    _public = _root / "public"
+    if (_public / "index.html").is_file():
+        os.environ.setdefault("FRONTEND_DIST", str(_public))
 
 from flask import Flask
 
